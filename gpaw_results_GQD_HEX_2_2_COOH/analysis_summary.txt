@@ -1,0 +1,29 @@
+GPAW Analysis Summary for GQD_HEX_2_2_COOH
+============================================================
+
+Structure:
+  Formula: C25H12O2
+  Number of atoms: 39
+  Cell size: 15.00 Å
+
+Calculation Parameters:
+  XC functional: PBE
+  Cutoff energy: 500 eV
+  k-points: (1, 1, 1)
+  Spin polarized: True
+
+Ground State:
+  Energy: -283.974846 eV
+
+Electronic Structure:
+  HOMO: -4.822 eV
+  LUMO: -2.239 eV
+  Band gap: 2.582 eV
+
+
+Output files:
+  - relaxed_GQD_HEX_2_2_COOH.xyz: Relaxed structure
+  - homo_lumo.txt: HOMO/LUMO eigenvalues
+  - energy_levels.png: Energy level diagram
+  - density.cube: Electronic density (for visualization)
+  - density_slice.png: 2D density visualization

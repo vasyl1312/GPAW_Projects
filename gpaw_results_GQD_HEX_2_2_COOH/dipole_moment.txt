@@ -1,0 +1,4 @@
+Electric Dipole Moment for GQD_HEX_2_2_COOH
+==================================================
+Vector (Debye): [-3.212542, -5.919487, 0.000497]
+Magnitude (Debye): 6.735039

@@ -1,0 +1,33 @@
+Divacancy Formation Energy Analysis for GQD_HEX_2_2
+----------------------------------------
+Total divacancy pairs analyzed: 30
+Valid calculations: 30
+Minimum formation energy: 1.574 eV for atoms (14, 23)
+Maximum formation energy: 4.576 eV for atoms (0, 1)
+Average formation energy: 3.289 eV
+Standard deviation: 1.100 eV
+
+Top 10 lowest formation energy divacancies (easiest to form):
+  #1 Atoms 14-23 (distance: 1.44 A): 1.574 eV
+  #2 Atoms 17-18 (distance: 1.43 A): 1.575 eV
+  #3 Atoms 8-21 (distance: 1.43 A): 1.575 eV
+  #4 Atoms 5-20 (distance: 1.44 A): 1.575 eV
+  #5 Atoms 2-19 (distance: 1.44 A): 1.575 eV
+  #6 Atoms 11-22 (distance: 1.44 A): 1.575 eV
+  #7 Atoms 18-23 (distance: 1.44 A): 2.455 eV
+  #8 Atoms 20-21 (distance: 1.44 A): 2.455 eV
+  #9 Atoms 21-22 (distance: 1.44 A): 2.456 eV
+  #10 Atoms 18-19 (distance: 1.44 A): 2.458 eV
+
+Top 10 highest formation energy divacancies (hardest to form):
+  #1 Atoms 0-1 (distance: 1.39 A): 4.576 eV
+  #2 Atoms 6-7 (distance: 1.39 A): 4.576 eV
+  #3 Atoms 9-10 (distance: 1.39 A): 4.576 eV
+  #4 Atoms 15-16 (distance: 1.39 A): 4.576 eV
+  #5 Atoms 3-4 (distance: 1.39 A): 4.573 eV
+  #6 Atoms 12-13 (distance: 1.39 A): 4.571 eV
+  #7 Atoms 4-5 (distance: 1.43 A): 3.921 eV
+  #8 Atoms 8-9 (distance: 1.43 A): 3.920 eV
+  #9 Atoms 0-17 (distance: 1.43 A): 3.920 eV
+  #10 Atoms 13-14 (distance: 1.43 A): 3.918 eV
+----------------------------------------

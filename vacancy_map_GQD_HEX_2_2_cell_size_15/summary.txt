@@ -1,0 +1,23 @@
+Vacancy Formation Energy Analysis for GQD_HEX_2_2
+----------------------------------------
+Total carbon atoms analyzed: 24
+Valid calculations: 24
+Minimum formation energy: 0.128 eV at atom index 11
+Maximum formation energy: 7.471 eV at atom index 18
+Average formation energy: 2.960 eV
+Standard deviation: 2.373 eV
+
+Top 5 lowest formation energy sites (easiest to remove):
+  Atom 11: 0.128 eV
+  Atom 2: 0.130 eV
+  Atom 7: 1.470 eV
+  Atom 16: 1.470 eV
+  Atom 9: 1.472 eV
+
+Top 5 highest formation energy sites (hardest to remove):
+  Atom 18: 7.471 eV
+  Atom 21: 7.471 eV
+  Atom 8: 5.983 eV
+  Atom 17: 5.980 eV
+  Atom 23: 5.717 eV
+----------------------------------------

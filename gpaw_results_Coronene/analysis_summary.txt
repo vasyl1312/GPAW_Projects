@@ -1,0 +1,29 @@
+GPAW Analysis Summary for Coronene
+============================================================
+
+Structure:
+  Formula: C24H12
+  Number of atoms: 36
+  Cell size: 15.00 Å
+
+Calculation Parameters:
+  XC functional: PBE
+  Cutoff energy: 500 eV
+  k-points: (1, 1, 1)
+  Spin polarized: True
+
+Ground State:
+  Energy: -261.934115 eV
+
+Electronic Structure:
+  HOMO: -4.628 eV
+  LUMO: -1.764 eV
+  Band gap: 2.864 eV
+
+
+Output files:
+  - relaxed_Coronene.xyz: Relaxed structure
+  - homo_lumo.txt: HOMO/LUMO eigenvalues
+  - energy_levels.png: Energy level diagram
+  - density.cube: Electronic density (for visualization)
+  - density_slice.png: 2D density visualization

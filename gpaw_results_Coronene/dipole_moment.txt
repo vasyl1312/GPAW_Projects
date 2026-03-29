@@ -1,0 +1,4 @@
+Electric Dipole Moment for Coronene
+==================================================
+Vector (Debye): [0.000089, -0.000019, 0.000311]
+Magnitude (Debye): 0.000324

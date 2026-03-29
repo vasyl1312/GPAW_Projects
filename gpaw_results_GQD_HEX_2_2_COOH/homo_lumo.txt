@@ -1,0 +1,9 @@
+HOMO-LUMO Analysis for GQD_HEX_2_2_COOH
+==================================================
+HOMO: -4.821621 eV
+LUMO: -2.239196 eV
+Band Gap: 2.582425 eV
+
+Spin-resolved:
+  Spin up   - HOMO: -4.821621 eV, LUMO: -2.239196 eV, Gap: 2.582425 eV
+  Spin down - HOMO: -4.821621 eV, LUMO: -2.239196 eV, Gap: 2.582425 eV

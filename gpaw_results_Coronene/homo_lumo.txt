@@ -1,0 +1,9 @@
+HOMO-LUMO Analysis for Coronene
+==================================================
+HOMO: -4.627822 eV
+LUMO: -1.764014 eV
+Band Gap: 2.863808 eV
+
+Spin-resolved:
+  Spin up   - HOMO: -4.627822 eV, LUMO: -1.764014 eV, Gap: 2.863808 eV
+  Spin down - HOMO: -4.627822 eV, LUMO: -1.764014 eV, Gap: 2.863808 eV
